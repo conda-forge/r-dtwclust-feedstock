@@ -3,7 +3,7 @@
 
 package:
   name: r-dtwclust
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 61d3d1562518846c5a5689dbac37743afff1e98fd6c854d04a5f02b393f2e46a
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
